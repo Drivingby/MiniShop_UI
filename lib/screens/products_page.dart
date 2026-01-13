@@ -8,27 +8,27 @@ class ProductsPage extends StatelessWidget {
   static final List<Map<String, dynamic>> products = [
     {
       'name': 'Chaussures Sport Nike',
-      'price': '25 000 FCFA',
+      'price': '300 $',
       'image': 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500',
     },
     {
       'name': 'MacBook Pro M3',
-      'price': '1 500 000 FCFA',
+      'price': '1 500 $',
       'image': 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500',
     },
     {
       'name': 'AirPods Pro',
-      'price': '180 000 FCFA',
+      'price': '180 $',
       'image': 'https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=500',
     },
     {
       'name': 'Samsung Galaxy Watch',
-      'price': '120 000 FCFA',
+      'price': '120 $',
       'image': 'https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500',
     },
     {
       'name': 'Sony WH-1000XM5',
-      'price': '220 000 FCFA',
+      'price': '220 $',
       'image': 'https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=500',
     },
   ];
